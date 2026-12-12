@@ -6,8 +6,8 @@ number on the page comes from `lib.js`, the file the test suite runs.
 
 Built by **Amer Karim**.
 
-- Live page: https://amerkarim114-hab.github.io/Amer-Karim-Collisions-Calculator/
-- Source: https://github.com/amerkarim114-hab/Amer-Karim-Collisions-Calculator
+- Live page: https://amerkarimhamdy.github.io/Amer-Karim-Collisions-Calculator/
+- Source: https://github.com/amerkarimhamdy/Amer-Karim-Collisions-Calculator
 
 ## The model
 
